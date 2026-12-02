@@ -1,6 +1,6 @@
 # Pedro Agrelli 
 
-**`Cloud Computing | Backend | DevOps`**
+**`Cloud Computing | DevOps`**
 
 ### Estudante de Engenharia de Software com foco em Cloud Computing e DevOps 
 #### AWS, Python, Linux e backend. AWS Certified Cloud Practitioner e busco evoluir cada vez mais na área de Cloud e infraestrutura. 
